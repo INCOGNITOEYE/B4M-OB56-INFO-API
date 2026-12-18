@@ -2,11 +2,11 @@
 
 # 🎮 Free Fire OB56 Player Information REST API
 
-[![Free Fire OB56](https://img.shields.io/badge/Free_Fire-OB56_API-FF6600?style=for-the-badge&logo=garena&logoColor=white)](https://t.me/ShihabXOFC)
+[![Free Fire OB56](https://img.shields.io/badge/Free_Fire-OB56_API-FF6600?style=for-the-badge&logo=garena&logoColor=white)](https://t.me/born4make)
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Vercel Serverless](https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com)
 [![License](https://img.shields.io/badge/License-MIT-4CAF50?style=for-the-badge)](LICENSE)
-[![Telegram Support](https://img.shields.io/badge/Telegram-@ShihabXOFC-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ShihabXOFC)
+[![Telegram Support](https://img.shields.io/badge/Telegram-@born4make-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/born4make)
 
 *High-performance, ultra-fast, Vercel serverless-ready RESTful API to lookup complete Garena Free Fire player profiles, identity, rank scores, guild info, equipment, and match statistics for OB56.*
 
@@ -17,7 +17,7 @@
 ---
 
 ## 📌 Keywords & Metadata
-`free-fire-api` `ff-player-info` `freefire-uid-lookup` `garena-freefire-ob56` `ff-stats-api` `free-fire-guild-lookup` `free-fire-account-inspector` `vercel-python-api` `flask-freefire` `Shihab-vai`
+`free-fire-api` `ff-player-info` `freefire-uid-lookup` `garena-freefire-ob56` `ff-stats-api` `free-fire-guild-lookup` `free-fire-account-inspector` `vercel-python-api` `flask-freefire` `born4make`
 
 ---
 
@@ -72,7 +72,7 @@ GET /
 ```json
 {
   "service": "Free Fire OB56 Player Info API (Vercel Ready)",
-  "developer": "Shihab vai",
+  "developer": "BORN 4 MAKE",
   "telegram": "https://t.me/born4make",
   "status": "online",
   "endpoint": "/info?uid={ff_uid}"
@@ -165,7 +165,7 @@ echo "Player: " . $data['identity']['name'];
 ```json
 {
   "status": "success",
-  "developer": "Shihab vai",
+  "developer": "BORN 4 MAKE",
   "identity": {
     "uid": "1704140050",
     "name": "^_^Masud^_^",
@@ -178,7 +178,7 @@ echo "Player: " . $data['identity']['name'];
     "likes_formatted": "2,545",
     "exp": 732079,
     "exp_formatted": "732,079",
-    "bio": "Telegram: @ShihabXOFC",
+    "bio": "Telegram: @born4make",
     "created_at": "2019-12-30 11:53 UTC",
     "account_age": "6 years and 11 months",
     "last_login": "45 minutes ago",
@@ -294,7 +294,7 @@ vercel --prod
 
 ## 👨‍💻 Developer & Support
 
-- **Developer**: [Shihab vai](https://t.me/born4make)
+- **Developer**: [born4make](https://t.me/born4make)
 - **Telegram Channel / Support**: [https://t.me/born4make](https://t.me/born4make)
 
 *Disclaimer: This project is built for educational and research purposes only.*
