@@ -587,7 +587,7 @@ class VercelFFInfoService:
 
         return {
             "status": "success",
-            "developer": "Shihab vai",
+            "developer": "BORN 4 MAKE",
             "identity": {
                 "uid": str(target_uid),
                 "name": nickname,
